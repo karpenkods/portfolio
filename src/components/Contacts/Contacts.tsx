@@ -13,8 +13,8 @@ import { Link } from '@/navigation'
 
 export const Contacts: FC = () => {
   const t = useTranslations('contacts')
-  const MotionButton = motion(IconButton as any)
-  const MotionStack = motion(Stack as any)
+  const MotionButton = motion.create(IconButton as any)
+  const MotionStack = motion.create(Stack as any)
   const isMobile = useMediaQueryDown('sm')
   const isMobileBig = useMediaQueryDown('md')
 

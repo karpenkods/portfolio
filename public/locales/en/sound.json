@@ -1,1 +1,7 @@
-{"modal":{"button-off":"No","button-on":"Yes","on-sound":"Turn on background music?"}}
+{
+  "modal": {
+    "button-off": "No",
+    "button-on": "Yes",
+    "on-sound": "Turn on background music?"
+  }
+}

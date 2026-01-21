@@ -1,6 +1,6 @@
 'use client'
 import { FC, useEffect } from 'react'
-import { useTranslations } from 'next-intl'
+import { useLocale, useTranslations } from 'next-intl'
 import { usePathname, useRouter } from '@/navigation'
 import { setCookie } from 'cookies-next'
 
@@ -15,6 +15,7 @@ interface IModalSoundProps {
 export const ModalSound: FC<IModalSoundProps> = ({ modalSound }) => {
   const pathname = usePathname()
   const router = useRouter()
+  const locale = useLocale()
   const t = useTranslations('modal')
   const isMobile = useMediaQueryDown('sm')
 
@@ -29,8 +30,12 @@ export const ModalSound: FC<IModalSoundProps> = ({ modalSound }) => {
 
   useEffect(() => {
     const language = navigator.languages ? navigator.languages[0] : navigator.language
-    if (language !== 'ru') router.push(pathname, { locale: 'en' })
-  }, [pathname, router])
+    const isRussian = language?.toLowerCase().startsWith('ru')
+
+    if (!isRussian && locale !== 'ru') {
+      router.push(pathname, { locale: 'en' })
+    }
+  }, [pathname, router, locale])
 
   return (
     <Dialog open={!modalSound}>

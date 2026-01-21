@@ -1,1 +1,9 @@
-{"button-about":"Обо мне","button-contacts":"Контакты","button-projects":"Проекты","button-resume":"Резюме","home":{"title":"Заголовок сайта"}}
+{
+  "button-about": "Обо мне",
+  "button-contacts": "Контакты",
+  "button-projects": "Проекты",
+  "button-resume": "Резюме",
+  "home": {
+    "title": "Заголовок сайта"
+  }
+}

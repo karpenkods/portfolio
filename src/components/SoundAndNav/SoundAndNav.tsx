@@ -76,7 +76,7 @@ export const SoundAndNav: FC<ISoundProps> = ({ modalSound }) => {
         >
           <Image
             priority
-            src={locale === 'en' ? Russian : English}
+            src={locale === 'ru' ? English : Russian}
             width={isMobile ? 48 : 54}
             height={isMobile ? 48 : 54}
             style={{ borderRadius: '50%' }}

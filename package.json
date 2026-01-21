@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "i18nexus pull -k Q9c_uQ4OUDmSZhtnpswjOw && next dev",
-    "build": "i18nexus pull && next build",
+    "build": "i18nexus pull -k Q9c_uQ4OUDmSZhtnpswjOw && next build",
     "start": "next start",
     "lint": "next lint",
     "update": "npm-check-updates"

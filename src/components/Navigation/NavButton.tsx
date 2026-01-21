@@ -14,8 +14,8 @@ interface INavButtonProps {
 }
 
 export const NavButton: FC<INavButtonProps> = ({ x, y, btn }) => {
-  const MotionStack = motion(Stack as any)
-  const MotionText = motion(Typography as any)
+  const MotionStack = motion.create(Stack as any)
+  const MotionText = motion.create(Typography as any)
 
   const item = {
     hidden: { opacity: 0 },

@@ -1,1 +1,12 @@
-{"contacts":{"email":"Your email","message":"Message","name":"your name","question":"You can ask a question in any convenient way, at any time.","send":"Send","send-error":"Error, try again later","send-success":"Message sent","title":"Contacts"}}
+{
+  "contacts": {
+    "email": "Your email",
+    "message": "Message",
+    "name": "your name",
+    "question": "You can ask a question in any convenient way, at any time.",
+    "send": "Send",
+    "send-error": "Error, try again later",
+    "send-success": "Message sent",
+    "title": "Contacts"
+  }
+}

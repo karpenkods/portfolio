@@ -1,1 +1,7 @@
-{"modal":{"button-off":"Нет","button-on":"Да","on-sound":"Включить фоновую музыку?"}}
+{
+  "modal": {
+    "button-off": "Нет",
+    "button-on": "Да",
+    "on-sound": "Включить фоновую музыку?"
+  }
+}
